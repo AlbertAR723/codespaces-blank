@@ -1,0 +1,9 @@
+imie = "Anna"
+wiek = 20
+wzrost = 1.72
+czy_student = True
+
+print(imie, type(imie))
+print(wiek, type(wiek))
+print(wzrost, type(wzrost))
+print(czy_student, type(czy_student)
