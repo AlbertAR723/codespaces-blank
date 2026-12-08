@@ -1,0 +1,27 @@
+Learn-Python
+
+Opis projektu
+
+Repozytorium zawiera ćwiczenia wykonane podczas kursu Learn Python.
+
+Projekt końcowy
+
+Projekt końcowy znajduje się w katalogu 06-final-project.
+
+Program umożliwia wykonywanie podstawowych operacji matematycznych za pomocą menu tekstowego.
+
+Uruchomienie
+
+python3 06-final-project/main.py
+Funkcjonalności
+
+Dodawanie
+Odejmowanie
+Mnożenie
+Dzielenie
+Zakończenie programu za pomocą opcji 0
+Technologie
+
+Python 3
+Git
+GitHub Codespaces
