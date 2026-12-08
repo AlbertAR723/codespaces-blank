@@ -1,11 +1,32 @@
-a = float(input("Podaj pierwszą liczbę: "))
-b = float(input("Podaj drugą liczbę: "))
+print("=== KALKULATOR ===")
 
-print("Suma:", a + b)
-print("Różnica:", a - b)
-print("Iloczyn:", a * b)
+while True:
+        print("\n1. Dodaj")
+        print("2. Odejmij")
+        print("3. Pomnóż")
+        print("4. Podziel")
+        print("0. Zakończ")
 
-if b != 0:
-    print("Iloraz:", a / b)
-else:
-     print("Nie można dzielić przez zero")
+        wybor = input("Wybierz opcję: ")
+
+        if wybor == "0":
+               print("Zakończono program.")
+               break
+
+        if wybor in ("1", "2", "3", "4"):
+               a = float(input("Podaj pierwszą liczbę: "))
+               b = float(input("Podaj drugą liczbę: "))
+
+               if wybor == "1":
+                     print("Wynik:", a + b)
+               elif wybor == "2":
+                     print("Wynik:", a - b)
+               elif wybor == "3":
+                     print("Wynik:", a * b)
+               elif wybor == "4":
+                     if b == 0:
+                           print("Nie można dzielić przez            zero!")
+                     else:
+                           print("Wynik:", a / b)
+        else:
+            print("Nieznana opcja! Wybierz od 0 do 4.")
